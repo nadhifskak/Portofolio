@@ -1,0 +1,1601 @@
+<html lang="id">
+<head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+ <title>Muhammad Nadhif Hermanto — IT CCTV & OSINT</title>
+
+ <meta name="description" content="Portofolio Muhammad Nadhif Hermanto — IT CCTV & OSINT (Open Source Intelligence).">
+ <link rel="icon" type="image/png" href="https://z-cdn-media.chatglm.cn/files/8ed5d64f-0929-4aaf-a4ee-d7623ac7f81c.png?auth_key=1880858208-36408be5d32f472f89dd11e6d37ef1ea-0-d6cb3d422c1e4d6eee43f11e4fd7bac9">
+ <meta property="og:title" content="Muhammad Nadhif Hermanto - IT CCTV & OSINT">
+ <meta property="og:description" content="Portofolio Muhammad Nadhif Hermanto - Spesialis IT CCTV, Jaringan, dan OSINT.">
+ <meta property="og:image" content="https://z-cdn-media.chatglm.cn/files/8ed5d64f-0929-4aaf-a4ee-d7623ac7f81c.png?auth_key=1880858208-36408be5d32f472f89dd11e6d37ef1ea-0-d6cb3d422c1e4d6eee43f11e4fd7bac9">
+ <meta property="og:type" content="website">
+
+ <script type="application/ld+json">
+ {
+ "@context": "https://schema.org",
+ "@type": "Person",
+ "name": "Muhammad Nadhif Hermanto",
+ "jobTitle": "IT CCTV & OSINT Specialist",
+ "email": "mnadhifh@gmail.com",
+ "sameAs": ["https://www.linkedin.com/in/muhammad-nadhif-hermanto-264384233"],
+ "alumniOf": { "@type": "CollegeOrUniversity", "name": "STMIK IKMI Cirebon" }
+ }
+ </script>
+
+ <link rel="preconnect" href="https://fonts.googleapis.com">
+ <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+ <script src="https://cdn.tailwindcss.com"></script>
+ <script src="https://code.iconify.design/iconify-icon/1.0.7/iconify-icon.min.js"></script>
+ <script>
+ tailwind.config = {
+ theme: {
+ extend: {
+ colors: { accent: '#2563eb', 'accent-dark': '#1d4ed8' },
+ fontFamily: { inter: ['Inter', 'sans-serif'] }
+ }
+ }
+ }
+ </script>
+ <style>
+ *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+ html,body{font-family:'Inter',sans-serif;background:#f8fafc;color:#0f172a;overflow:hidden;height:100%;width:100%}
+ ::-webkit-scrollbar{width:4px}
+ ::-webkit-scrollbar-track{background:transparent}
+ ::-webkit-scrollbar-thumb{background:rgba(37,99,235,.3);border-radius:2px}
+
+ .deck{position:relative;width:100%;height:100vh;overflow:hidden}
+ .slide{position:absolute;inset:0;display:flex;align-items:flex-start;justify-content:center;opacity:0;visibility:hidden;z-index:1;transition:opacity .8s cubic-bezier(.4,0,.2,1),visibility 0s .8s;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch}
+ .slide.active{opacity:1;visibility:visible;z-index:2;transition:opacity .8s cubic-bezier(.4,0,.2,1),visibility 0s 0s}
+ .slide-bg-dark{background:linear-gradient(160deg,#f8fafc 0%,#e2e8f0 40%,#f1f5f9 100%)}
+ .slide-bg-subtle{background:linear-gradient(160deg,#ffffff 0%,#f1f5f9 40%,#f8fafc 100%)}
+ .slide-bg-accent{background:linear-gradient(160deg,#eff6ff 0%,#dbeafe 50%,#f8fafc 100%)}
+
+ .orb{position:absolute;border-radius:50%;pointer-events:none;filter:blur(120px);opacity:.2}
+ .grid-overlay{position:absolute;inset:0;pointer-events:none;opacity:.03;background-image:linear-gradient(rgba(0,0,0,.3) 1px,transparent 1px),linear-gradient(90deg,rgba(0,0,0,.3) 1px,transparent 1px);background-size:80px 80px}
+
+ [data-anim]{opacity:0;transform:translateY(32px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+ .slide.active [data-anim]{opacity:1;transform:translateY(0)}
+ .slide.active [data-anim="1"]{transition-delay:.1s}
+ .slide.active [data-anim="2"]{transition-delay:.2s}
+ .slide.active [data-anim="3"]{transition-delay:.3s}
+ .slide.active [data-anim="4"]{transition-delay:.4s}
+ .slide.active [data-anim="5"]{transition-delay:.5s}
+ .slide.active [data-anim="6"]{transition-delay:.6s}
+ .slide.active [data-anim="7"]{transition-delay:.7s}
+ .slide.active [data-anim="8"]{transition-delay:.8s}
+ .slide.active [data-anim="9"]{transition-delay:.9s}
+ .slide.active [data-anim="10"]{transition-delay:1s}
+
+ [data-anim-left]{opacity:0;transform:translateX(-40px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+ .slide.active [data-anim-left]{opacity:1;transform:translateX(0)}
+ .slide.active [data-anim-left="1"]{transition-delay:.15s}
+ .slide.active [data-anim-left="2"]{transition-delay:.3s}
+
+ [data-anim-right]{opacity:0;transform:translateX(40px);transition:opacity .7s cubic-bezier(.4,0,.2,1),transform .7s cubic-bezier(.4,0,.2,1)}
+ .slide.active [data-anim-right]{opacity:1;transform:translateX(0)}
+ .slide.active [data-anim-right="1"]{transition-delay:.15s}
+ .slide.active [data-anim-right="2"]{transition-delay:.3s}
+
+ [data-anim-scale]{opacity:0;transform:scale(.88);transition:opacity .8s cubic-bezier(.4,0,.2,1),transform .8s cubic-bezier(.4,0,.2,1)}
+ .slide.active [data-anim-scale]{opacity:1;transform:scale(1)}
+ .slide.active [data-anim-scale="1"]{transition-delay:.2s}
+
+ .progress-bar{position:fixed;top:0;left:0;height:3px;z-index:100;background:linear-gradient(90deg,#2563eb,#3b82f6,#60a5fa);transition:width .6s cubic-bezier(.4,0,.2,1);box-shadow:0 0 16px rgba(37,99,235,.3)}
+
+ .side-nav{position:fixed;right:28px;top:50%;transform:translateY(-50%);z-index:90;display:flex;flex-direction:column;gap:16px}
+ .side-dot{width:10px;height:10px;border-radius:50%;border:none;background:rgba(0,0,0,.1);cursor:pointer;transition:all .4s cubic-bezier(.4,0,.2,1);padding:0;position:relative}
+ .side-dot::after{content:attr(data-label);position:absolute;right:22px;top:50%;transform:translateY(-50%) translateX(8px);white-space:nowrap;font-size:11px;font-weight:500;color:rgba(0,0,0,.6);opacity:0;pointer-events:none;transition:opacity .3s ease,transform .3s ease;background:rgba(255,255,255,.9);backdrop-filter:blur(8px);padding:4px 10px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+ .side-dot:hover::after{opacity:1;transform:translateY(-50%) translateX(0)}
+ .side-dot:hover{background:rgba(0,0,0,.2)}
+ .side-dot.active{background:#2563eb;height:28px;border-radius:5px;box-shadow:0 0 12px rgba(37,99,235,.3)}
+
+ .mobile-nav{position:fixed;bottom:0;left:0;right:0;z-index:95;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);border-top:1px solid rgba(0,0,0,.06);display:none;padding:6px 0 env(safe-area-inset-bottom, 8px)}
+ .mobile-nav-inner{display:flex;align-items:center;justify-content:space-around;max-width:500px;margin:0 auto}
+ .mobile-nav-btn{display:flex;flex-direction:column;align-items:center;gap:2px;padding:4px 6px;border:none;background:none;cursor:pointer;color:rgba(0,0,0,.25);transition:all .3s ease;min-width:44px;min-height:44px;justify-content:center}
+ .mobile-nav-btn iconify-icon{font-size:18px}
+ .mobile-nav-btn span{font-size:8px;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
+ .mobile-nav-btn.active{color:#2563eb}
+ .mobile-nav-btn:active{transform:scale(.92)}
+
+ .slide-counter{position:fixed;bottom:28px;right:28px;z-index:90;font-size:13px;font-weight:600;color:rgba(0,0,0,.3);display:flex;align-items:baseline;gap:4px}
+ .slide-counter .current{color:#0f172a;font-size:22px;font-weight:700}
+
+ .nav-arrow{position:fixed;top:50%;z-index:90;width:48px;height:48px;border-radius:14px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.06);backdrop-filter:blur(8px);color:rgba(0,0,0,.3);cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .35s cubic-bezier(.4,0,.2,1)}
+ .nav-arrow:hover{background:rgba(37,99,235,.1);border-color:rgba(37,99,235,.2);color:#2563eb;transform:translateY(-50%) scale(1.08)}
+ .nav-arrow.prev{left:28px;transform:translateY(-50%)}
+ .nav-arrow.next{right:68px;transform:translateY(-50%)}
+
+ .kb-hint{position:fixed;bottom:28px;left:28px;z-index:90;display:flex;align-items:center;gap:6px;color:rgba(0,0,0,.18);font-size:11px;font-weight:500}
+ .kb-hint kbd{display:inline-flex;align-items:center;justify-content:center;min-width:22px;height:20px;padding:0 5px;background:rgba(0,0,0,.04);border:1px solid rgba(0,0,0,.08);border-radius:4px;font-family:'Inter',sans-serif;font-size:10px;font-weight:600;color:rgba(0,0,0,.35)}
+
+ .text-gradient{background:linear-gradient(135deg,#0f172a 0%,#2563eb 50%,#3b82f6 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+ .label{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#2563eb}
+ .label-dot{width:6px;height:6px;border-radius:50%;background:#2563eb}
+ .label-green{color:#059669}.label-green .label-dot{background:#059669}
+ .label-purple{color:#7c3aed}.label-purple .label-dot{background:#7c3aed}
+
+ .glass{background:rgba(255,255,255,.7);border:1px solid rgba(0,0,0,.06);border-radius:16px;transition:all .4s cubic-bezier(.4,0,.2,1);box-shadow:0 1px 3px rgba(0,0,0,.04)}
+ .glass:hover{background:#fff;border-color:rgba(37,99,235,.2);transform:translateY(-3px);box-shadow:0 12px 40px rgba(0,0,0,.08)}
+
+ .pill{display:inline-flex;align-items:center;gap:5px;padding:5px 14px;border-radius:999px;font-size:12px;font-weight:500;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.06);color:rgba(15,23,42,.6);transition:all .3s ease;white-space:nowrap}
+ .pill:hover{background:rgba(0,0,0,.06);border-color:rgba(0,0,0,.1);transform:translateY(-1px)}
+ .pill-blue{background:rgba(37,99,235,.08);border-color:rgba(37,99,235,.15);color:#2563eb}
+ .pill-green{background:rgba(16,185,129,.08);border-color:rgba(16,185,129,.15);color:#059669}
+ .pill-purple{background:rgba(124,58,237,.08);border-color:rgba(124,58,237,.15);color:#7c3aed}
+ .pill-amber{background:rgba(245,158,11,.08);border-color:rgba(245,158,11,.15);color:#d97706}
+
+ .photo-frame{position:relative;border-radius:24px;padding:2px;background:linear-gradient(135deg,#2563eb,rgba(37,99,235,.3) 50%,#3b82f6)}
+ .photo-frame img{border-radius:22px;display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+ .photo-glow{position:absolute;inset:-20px;border-radius:40px;background:radial-gradient(ellipse,rgba(37,99,235,.08),transparent 70%);z-index:-1;filter:blur(20px)}
+
+ .tl-item{position:relative;padding-left:32px;padding-bottom:28px}
+ .tl-item::before{content:'';position:absolute;left:6px;top:16px;bottom:0;width:1px;background:linear-gradient(180deg,rgba(37,99,235,.2),rgba(37,99,235,.02))}
+ .tl-item:last-child::before{display:none}
+ .tl-dot{position:absolute;left:0;top:6px;width:13px;height:13px;border-radius:50%;background:#ffffff;border:2px solid #2563eb;z-index:2;box-shadow:0 0 0 4px rgba(37,99,235,.1)}
+
+ .badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:6px;font-size:11px;font-weight:600}
+ .badge-blue{background:rgba(37,99,235,.08);border:1px solid rgba(37,99,235,.15);color:#2563eb}
+ .badge-green{background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.15);color:#059669}
+ .badge-purple{background:rgba(124,58,237,.08);border:1px solid rgba(124,58,237,.15);color:#7c3aed}
+ .badge-amber{background:rgba(245,158,11,.08);border:1px solid rgba(245,158,11,.15);color:#d97706}
+
+ .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(0,0,0,.08),transparent)}
+
+ .slide-inner{width:100%;max-width:1200px;margin:0 auto;padding:60px 32px;position:relative;z-index:2}
+
+ .about-section{background:rgba(0,0,0,.02);border:1px solid rgba(0,0,0,.05);border-radius:16px;padding:20px 24px;transition:all .3s ease}
+ .about-section:hover{background:rgba(0,0,0,.03);border-color:rgba(0,0,0,.08)}
+ .about-section-title{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+ .about-section-title iconify-icon{color:#2563eb;font-size:16px}
+ .about-section-title span{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(15,23,42,.35)}
+
+ .competency-row{display:flex;align-items:flex-start;gap:12px;padding:10px 0;border-bottom:1px solid rgba(0,0,0,.04)}
+ .competency-row:last-child{border-bottom:none}
+ .competency-icon{width:32px;height:32px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+ .ci-blue{background:rgba(37,99,235,.08);color:#2563eb}
+ .ci-green{background:rgba(16,185,129,.08);color:#059669}
+ .ci-purple{background:rgba(124,58,237,.08);color:#7c3aed}
+ .ci-amber{background:rgba(245,158,11,.08);color:#d97706}
+ .competency-name{font-size:13px;font-weight:600;color:rgba(15,23,42,.75);margin-bottom:2px}
+ .competency-desc{font-size:11px;color:rgba(15,23,42,.4);font-weight:400;line-height:1.5}
+
+ .soft-skill-item{display:flex;align-items:center;gap:10px;padding:8px 0}
+ .soft-skill-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0}
+ .soft-skill-text{font-size:12px;color:rgba(15,23,42,.45);font-weight:400}
+
+ .lang-bar-bg{height:5px;border-radius:3px;background:rgba(0,0,0,.06);flex:1;overflow:hidden}
+ .lang-bar-fill{height:100%;border-radius:3px;transition:width 1s cubic-bezier(.4,0,.2,1) .6s}
+ .lang-row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+ .lang-row:last-child{margin-bottom:0}
+ .lang-name{font-size:12px;font-weight:600;color:rgba(15,23,42,.5);min-width:90px}
+ .lang-level{font-size:10px;color:rgba(15,23,42,.25);min-width:50px;text-align:right}
+
+ .value-card{background:rgba(0,0,0,.02);border:1px solid rgba(0,0,0,.05);border-radius:14px;padding:18px;text-align:center;transition:all .4s cubic-bezier(.4,0,.2,1)}
+ .value-card:hover{background:rgba(37,99,235,.05);border-color:rgba(37,99,235,.15);transform:translateY(-3px);box-shadow:0 8px 32px rgba(0,0,0,.06)}
+ .value-icon{width:44px;height:44px;border-radius:13px;display:flex;align-items:center;justify-content:center;margin:0 auto 12px}
+ .vi-blue{background:rgba(37,99,235,.08);color:#2563eb}
+ .vi-green{background:rgba(16,185,129,.08);color:#059669}
+ .vi-purple{background:rgba(124,58,237,.08);color:#7c3aed}
+
+ .availability-badge{display:inline-flex;align-items:center;gap:6px;padding:6px 16px;border-radius:999px;font-size:12px;font-weight:600;background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.15);color:#059669}
+ .availability-dot{width:7px;height:7px;border-radius:50%;background:#10b981;animation:pulse-dot 2s ease-in-out infinite}
+ @keyframes pulse-dot{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(16,185,129,.3)}50%{opacity:.7;box-shadow:0 0 0 6px rgba(16,185,129,0)}}
+
+ .contact-card{background:rgba(0,0,0,.02);border:1px solid rgba(0,0,0,.05);border-radius:20px;padding:28px;text-align:center;transition:all .4s cubic-bezier(.4,0,.2,1);cursor:pointer;text-decoration:none;color:inherit;display:block}
+ .contact-card:hover{background:rgba(37,99,235,.05);border-color:rgba(37,99,235,.2);transform:translateY(-4px);box-shadow:0 12px 40px rgba(37,99,235,.08)}
+ .contact-icon{width:56px;height:56px;border-radius:16px;background:rgba(0,0,0,.03);border:1px solid rgba(0,0,0,.06);display:flex;align-items:center;justify-content:center;margin:0 auto 16px;transition:all .35s ease;color:#2563eb}
+ .contact-card:hover .contact-icon{background:#2563eb;border-color:#2563eb;color:#fff;transform:scale(1.08)}
+
+ .toast{position:fixed;bottom:32px;left:50%;z-index:200;transform:translateX(-50%) translateY(100px);background:rgba(255,255,255,.95);color:#0f172a;padding:12px 28px;border-radius:12px;font-size:14px;font-weight:500;backdrop-filter:blur(12px);border:1px solid rgba(0,0,0,.06);box-shadow:0 10px 30px rgba(0,0,0,.1);pointer-events:none;transition:transform .4s cubic-bezier(.4,0,.2,1)}
+ .toast.show{transform:translateX(-50%) translateY(0)}
+
+ img{opacity:0;transition:opacity .6s ease}img.loaded{opacity:1}
+
+ .scroll-indicator{position:fixed;bottom:0;left:0;right:0;z-index:85;display:none;justify-content:center;padding:10px 0 6px;background:linear-gradient(transparent,rgba(255,255,255,.9));pointer-events:none}
+ .scroll-indicator-inner{display:flex;align-items:center;gap:6px;color:rgba(0,0,0,.2);font-size:10px;font-weight:500;animation:scroll-bounce 2s ease-in-out infinite}
+ @keyframes scroll-bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+
+ @media(max-width:768px){
+ .side-nav{right:8px;gap:10px}.side-dot{width:7px;height:7px}.side-dot.active{height:20px;border-radius:4px}.side-dot::after{display:none}
+ .nav-arrow{display:none!important}
+ .slide-counter{bottom:70px;right:16px}.slide-counter .current{font-size:18px}
+ .kb-hint{display:none}
+ .mobile-nav{display:block}
+ .slide-inner{padding:50px 16px 90px}
+ .photo-frame.hero-photo{width:180px!important;height:230px!important}
+ .photo-frame.about-photo{width:120px!important;height:155px!important}
+ .scroll-indicator{display:flex}
+ .glass:hover{transform:none}
+ .about-section{padding:16px 18px}
+ .contact-card{padding:20px 16px}
+ .slide-inner.footer-slide{padding:50px 16px 90px}
+ }
+
+ @media(max-width:380px){
+ .slide-inner{padding:40px 14px 90px}
+ .photo-frame.hero-photo{width:150px!important;height:195px!important}
+ .pill{font-size:11px;padding:4px 10px}
+ }
+
+ @media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+ [data-anim],[data-anim-left],[data-anim-right],[data-anim-scale]{opacity:1!important;transform:none!important}
+ img{opacity:1!important}.slide{transition-duration:.01ms!important}
+ }
+ </style>
+</head>
+<body>
+
+<div class="progress-bar" id="progressBar" style="width:0%"></div>
+
+<nav class="mobile-nav" id="mobileNav">
+ <div class="mobile-nav-inner">
+ <button class="mobile-nav-btn active" data-slide="0"><iconify-icon icon="lucide:home" width="18"></iconify-icon><span>Home</span></button>
+ <button class="mobile-nav-btn" data-slide="1"><iconify-icon icon="lucide:user" width="18"></iconify-icon><span>Profil</span></button>
+ <button class="mobile-nav-btn" data-slide="2"><iconify-icon icon="lucide:briefcase" width="18"></iconify-icon><span>Karier</span></button>
+ <button class="mobile-nav-btn" data-slide="3"><iconify-icon icon="lucide:graduation-cap" width="18"></iconify-icon><span>Pendidikan</span></button>
+ <button class="mobile-nav-btn" data-slide="4"><iconify-icon icon="lucide:shield" width="18"></iconify-icon><span>Project</span></button>
+ <button class="mobile-nav-btn" data-slide="5"><iconify-icon icon="lucide:mail" width="18"></iconify-icon><span>Kontak</span></button>
+ </div>
+</nav>
+
+<div class="scroll-indicator" id="scrollIndicator"><div class="scroll-indicator-inner"><iconify-icon icon="lucide:chevron-down" width="12"></iconify-icon>Scroll ke bawah</div></div>
+
+<nav class="side-nav" id="sideNav" aria-label="Slide navigation">
+ <button class="side-dot active" data-slide="0" data-label="Home"></button>
+ <button class="side-dot" data-slide="1" data-label="Tentang"></button>
+ <button class="side-dot" data-slide="2" data-label="Pengalaman"></button>
+ <button class="side-dot" data-slide="3" data-label="Pendidikan"></button>
+ <button class="side-dot" data-slide="4" data-label="Project"></button>
+ <button class="side-dot" data-slide="5" data-label="Kontak"></button>
+</nav>
+
+<button class="nav-arrow prev" id="prevBtn" aria-label="Previous slide"><iconify-icon icon="lucide:chevron-left" width="22"></iconify-icon></button>
+<button class="nav-arrow next" id="nextBtn" aria-label="Next slide"><iconify-icon icon="lucide:chevron-right" width="22"></iconify-icon></button>
+
+<div class="slide-counter"><span class="current" id="counterCurrent">01</span><span>/</span><span id="counterTotal">06</span></div>
+<div class="kb-hint"><kbd>←</kbd><kbd>→</kbd><span>navigasi</span></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="deck" id="deck">
+
+ <!-- SLIDE 1: HERO -->
+ <div class="slide active slide-bg-dark" id="slide-0">
+ <div class="grid-overlay"></div>
+ <div class="orb" style="width:600px;height:600px;background:#2563eb;top:-200px;right:-100px;opacity:.12"></div>
+ <div class="orb" style="width:400px;height:400px;background:#3b82f6;bottom:-100px;left:-80px;opacity:.08"></div>
+ <div class="slide-inner">
+ <div class="flex flex-col-reverse lg:flex-row items-center gap-10 lg:gap-20">
+ <div class="flex-1 text-center lg:text-left">
+ <div data-anim="1" class="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-blue-500/20 bg-blue-500/8 mb-6"><span class="w-2 h-2 rounded-full bg-blue-500 animate-pulse"></span><span class="text-xs font-medium text-blue-600 tracking-wide">Open To Work</span></div>
+ <h1 data-anim="2" class="text-3xl sm:text-5xl lg:text-7xl font-bold leading-[1.05] tracking-tight mb-5 text-slate-900">Muhammad<br><span class="text-gradient">Nadhif Hermanto</span></h1>
+ <p data-anim="3" class="text-lg sm:text-2xl text-slate-500 font-light mb-3">IT CCTV & OSINT</p>
+ <p data-anim="4" class="text-sm sm:text-base text-slate-400 font-light leading-relaxed max-w-lg mx-auto lg:mx-0 mb-8">Mengamankan operasional melalui teknologi — dari infrastruktur jaringan pengawasan hingga investigasi digital dan sumber terbuka (OSINT).</p>
+ <div data-anim="5" class="flex flex-col sm:flex-row items-center gap-3 justify-center lg:justify-start">
+ <button onclick="goSlide(1)" class="group inline-flex items-center gap-2 px-7 py-3.5 bg-accent hover:bg-accent-dark text-white text-sm font-semibold rounded-xl transition-all duration-300">Tentang Saya<iconify-icon icon="lucide:arrow-right" width="16" class="group-hover:translate-x-1 transition-transform"></iconify-icon></button>
+ <button onclick="goSlide(4)" class="inline-flex items-center gap-2 px-7 py-3.5 border border-slate-300 hover:border-slate-400 bg-slate-50 text-slate-500 hover:text-slate-700 text-sm font-medium rounded-xl transition-all duration-300">Project Saya</button>
+ </div>
+ </div>
+ <div class="flex-shrink-0" data-anim-scale="1"><div class="relative"><div class="photo-glow"></div><div class="photo-frame hero-photo" style="width:280px;height:360px"><img src="https://z-cdn-media.chatglm.cn/files/8ed5d64f-0929-4aaf-a4ee-d7623ac7f81c.png?auth_key=1880858208-36408be5d32f472f89dd11e6d37ef1ea-0-d6cb3d422c1e4d6eee43f11e4fd7bac9" alt="Muhammad Nadhif Hermanto" onerror="this.src='https://picsum.photos/seed/nadhif-hero/400/500.jpg';this.onerror=null"></div></div></div>
+ </div>
+ </div>
+ </div>
+
+ <!-- SLIDE 2: TENTANG SAYA -->
+ <div class="slide slide-bg-subtle" id="slide-1">
+ <div class="grid-overlay"></div>
+ <div class="orb" style="width:500px;height:500px;background:#3b82f6;top:0;right:0;opacity:.07"></div>
+ <div class="slide-inner" style="padding-bottom:100px">
+ <div class="label" data-anim="1"><span class="label-dot"></span>Profil</div>
+ <h2 data-anim="2" class="text-3xl sm:text-5xl font-bold tracking-tight mt-3 mb-6 text-slate-900">Tentang Saya</h2>
+ <div class="flex flex-col lg:flex-row gap-6 items-start mb-6">
+ <div class="flex-shrink-0 mx-auto lg:mx-0" data-anim-left="1">
+ <div class="relative"><div class="photo-glow"></div><div class="photo-frame about-photo" style="width:160px;height:205px"><img src="https://z-cdn-media.chatglm.cn/files/8ed5d64f-0929-4aaf-a4ee-d7623ac7f81c.png?auth_key=1880858208-36408be5d32f472f89dd11e6d37ef1ea-0-d6cb3d422c1e4d6eee43f11e4fd7bac9" alt="Muhammad Nadhif Hermanto" onerror="this.src='https://picsum.photos/seed/nadhif-about/300/375.jpg';this.onerror=null"></div></div>
+ <div class="grid grid-cols-3 gap-2 mt-3">
+ <div class="text-center py-2 px-1 rounded-lg" style="background:rgba(0,0,0,.02);border:1px solid rgba(0,0,0,.06)"><div class="text-lg font-bold text-blue-600">3+</div><div class="text-[9px] text-slate-400 leading-tight">Tahun<br>Pengalaman</div></div>
+ <div class="text-center py-2 px-1 rounded-lg" style="background:rgba(0,0,0,.02);border:1px solid rgba(0,0,0,.06)"><div class="text-lg font-bold text-blue-600">3+</div><div class="text-[9px] text-slate-400 leading-tight">Proyek<br>Keamanan</div></div>
+ <div class="text-center py-2 px-1 rounded-lg" style="background:rgba(0,0,0,.02);border:1px solid rgba(0,0,0,.06)"><div class="text-lg font-bold text-blue-600">S1</div><div class="text-[9px] text-slate-400 leading-tight">Teknik<br>Informatika</div></div>
+ </div>
+ </div>
+ <div class="flex-1" data-anim-right="1">
+ <div class="mb-4"><span class="availability-badge"><span class="availability-dot"></span>Open To Work</span></div>
+ <div class="about-section mb-4">
+ <div class="about-section-title"><iconify-icon icon="lucide:user-circle" width="16"></iconify-icon><span>Ringkasan</span></div>
+ <p class="text-slate-600 font-light leading-[1.85] text-[14px] mb-3">Lulusan <strong class="text-slate-800 font-medium">S1 Teknik Informatika STMIK IKMI Cirebon</strong> (IPK 3.32/4.00) dengan fokus keahlian di bidang <strong class="text-slate-700 font-medium">IT CCTV & OSINT (Open Source Intelligence)</strong>.</p>
+ <p class="text-slate-600 font-light leading-[1.85] text-[14px]">Memiliki kombinasi keahlian teknis dan analitis yang kuat—mencakup instalasi, konfigurasi, dan pemeliharaan infrastruktur jaringan CCTV, serta <strong class="text-slate-700 font-medium">kemampuan investigasi digital dan tracing informasi dari sumber terbuka</strong>.</p>
+ </div>
+ <div class="grid grid-cols-3 gap-2">
+ <div class="value-card"><div class="value-icon vi-blue"><iconify-icon icon="lucide:shield-check" width="20"></iconify-icon></div><h4 class="text-[10px] sm:text-xs font-bold text-slate-700 mb-1">Keamanan Menyeluruh</h4><p class="text-[9px] sm:text-[10px] text-slate-400 font-light">Fisik & digital</p></div>
+ <div class="value-card"><div class="value-icon vi-green"><iconify-icon icon="lucide:wrench" width="20"></iconify-icon></div><h4 class="text-[10px] sm:text-xs font-bold text-slate-700 mb-1">Siap Lapangan & Studio</h4><p class="text-[9px] sm:text-[10px] text-slate-400 font-light">On-site & remote</p></div>
+ <div class="value-card"><div class="value-icon vi-purple"><iconify-icon icon="lucide:search" width="20"></iconify-icon></div><h4 class="text-[10px] sm:text-xs font-bold text-slate-700 mb-1">Investigasi Digital</h4><p class="text-[9px] sm:text-[10px] text-slate-400 font-light">OSINT & tracing</p></div>
+ </div>
+ </div>
+ </div>
+ <div class="grid lg:grid-cols-5 gap-5 mb-5">
+ <div class="lg:col-span-3" data-anim="3">
+ <div class="about-section">
+ <div class="about-section-title"><iconify-icon icon="lucide:cpu" width="16"></iconify-icon><span>Kompetensi Teknis Utama</span></div>
+ <div class="competency-row"><div class="competency-icon ci-purple"><iconify-icon icon="lucide:search" width="16"></iconify-icon></div><div><div class="competency-name">Open Source Intelligence (OSINT)</div><div class="competency-desc">Investigasi digital, tracing informasi, dan analisis data sumber terbuka</div></div></div>
+ <div class="competency-row"><div class="competency-icon ci-blue"><iconify-icon icon="lucide:scan-line" width="16"></iconify-icon></div><div><div class="competency-name">Vulnerability Assessment & Pentesting</div><div class="competency-desc">Audit SSL/TLS, XSS/SQLi, directory fuzzing — OWASP Top 10</div></div></div>
+ <div class="competency-row"><div class="competency-icon ci-green"><iconify-icon icon="lucide:video" width="16"></iconify-icon></div><div><div class="competency-name">Infrastruktur CCTV & Jaringan Pengawasan</div><div class="competency-desc">Instalasi, konfigurasi, monitoring 24 jam, dokumentasi topologi</div></div></div>
+ <div class="competency-row"><div class="competency-icon ci-blue"><iconify-icon icon="lucide:scan-eye" width="16"></iconify-icon></div><div><div class="competency-name">Analisis Visual & Keamanan Fisik</div><div class="competency-desc">Monitoring CCTV, identifikasi anomali, penerapan standar GMP</div></div></div>
+ <div class="competency-row"><div class="competency-icon ci-amber"><iconify-icon icon="lucide:network" width="16"></iconify-icon></div><div><div class="competency-name">Jaringan Komputer & Troubleshooting</div><div class="competency-desc">Konfigurasi jaringan, dukungan teknis on-site & remote</div></div></div>
+ </div>
+ </div>
+ <div class="lg:col-span-2 flex flex-col gap-4" data-anim="4">
+ <div class="about-section">
+ <div class="about-section-title"><iconify-icon icon="lucide:heart-handshake" width="16"></iconify-icon><span>Kemampuan Interpersonal</span></div>
+ <div class="soft-skill-item"><div class="soft-skill-dot" style="background:#2563eb"></div><span class="soft-skill-text"><strong class="text-slate-600">Problem Solving</strong></span></div>
+ <div class="soft-skill-item"><div class="soft-skill-dot" style="background:#059669"></div><span class="soft-skill-text"><strong class="text-slate-600">Detail-Oriented</strong></span></div>
+ <div class="soft-skill-item"><div class="soft-skill-dot" style="background:#7c3aed"></div><span class="soft-skill-text"><strong class="text-slate-600">Adaptif & Dinamis</strong></span></div>
+ <div class="soft-skill-item"><div class="soft-skill-dot" style="background:#d97706"></div><span class="soft-skill-text"><strong class="text-slate-600">Self-Learner</strong></span></div>
+ <div class="soft-skill-item"><div class="soft-skill-dot" style="background:#dc2626"></div><span class="soft-skill-text"><strong class="text-slate-600">Mandiri & Tim</strong></span></div>
+ </div>
+ <div class="about-section">
+ <div class="about-section-title"><iconify-icon icon="lucide:languages" width="16"></iconify-icon><span>Bahasa</span></div>
+ <div class="lang-row"><span class="lang-name">Indonesia</span><div class="lang-bar-bg"><div class="lang-bar-fill" style="width:100%;background:linear-gradient(90deg,#2563eb,#60a5fa)"></div></div><span class="lang-level">Native</span></div>
+ <div class="lang-row"><span class="lang-name">Inggris</span><div class="lang-bar-bg"><div class="lang-bar-fill" style="width:55%;background:linear-gradient(90deg,#7c3aed,#a78bfa)"></div></div><span class="lang-level">Mid</span></div>
+ </div>
+ <div class="about-section">
+ <div class="about-section-title"><iconify-icon icon="lucide:briefcase" width="16"></iconify-icon><span>Ketersediaan</span></div>
+ <div class="flex flex-col gap-2">
+ <div class="flex items-center gap-2"><iconify-icon icon="lucide:calendar-check" width="13" class="text-emerald-500"></iconify-icon><span class="text-[12px] text-slate-500"><strong class="text-slate-600">Status:</strong> Tersedia segera</span></div>
+ <div class="flex items-center gap-2"><iconify-icon icon="lucide:map-pin" width="13" class="text-blue-500"></iconify-icon><span class="text-[12px] text-slate-500"><strong class="text-slate-600">Lokasi:</strong> Majalengka, Jawa Barat</span></div>
+ <div class="flex items-center gap-2"><iconify-icon icon="lucide:car" width="13" class="text-amber-500"></iconify-icon><span class="text-[12px] text-slate-500"><strong class="text-slate-600">Relokasi:</strong> Jabodetabek & Jabar</span></div>
+ </div>
+ </div>
+ </div>
+ </div>
+ <div data-anim="5">
+ <div class="about-section">
+ <div class="about-section-title"><iconify-icon icon="lucide:wrench" width="16"></iconify-icon><span>Teknologi & Tools</span></div>
+ <div class="flex flex-wrap gap-2">
+ <span class="pill pill-blue"><iconify-icon icon="lucide:search" width="12"></iconify-icon> OSINT</span>
+ <span class="pill pill-purple"><iconify-icon icon="lucide:shield" width="12"></iconify-icon> Cybersecurity</span>
+ <span class="pill pill-green"><iconify-icon icon="lucide:video" width="12"></iconify-icon> CCTV & IP Cam</span>
+ <span class="pill pill-amber"><iconify-icon icon="lucide:wrench" width="12"></iconify-icon> Troubleshooting</span>
+ <span class="pill"><iconify-icon icon="lucide:globe" width="12"></iconify-icon> Shodan</span>
+ <span class="pill"><iconify-icon icon="lucide:terminal" width="12"></iconify-icon> Nmap</span>
+ <span class="pill"><iconify-icon icon="lucide:file-search" width="12"></iconify-icon> Google Dorks</span>
+ <span class="pill"><iconify-icon icon="lucide:code-2" width="12"></iconify-icon> Python</span>
+ <span class="pill"><iconify-icon icon="lucide:network" width="12"></iconify-icon> Networking</span>
+ </div>
+ </div>
+ </div>
+ </div>
+ </div>
+
+ <!-- SLIDE 3: PENGALAMAN -->
+ <div class="slide slide-bg-dark" id="slide-2">
+ <div class="grid-overlay"></div>
+ <div class="orb" style="width:400px;height:400px;background:#2563eb;bottom:-100px;left:-50px;opacity:.06"></div>
+ <div class="slide-inner">
+ <div class="label" data-anim="1"><span class="label-dot"></span>Career</div>
+ <h2 data-anim="2" class="text-3xl sm:text-5xl font-bold tracking-tight mt-3 mb-10 text-slate-900">Pengalaman Kerja</h2>
+ <div class="max-w-3xl" data-anim="3">
+ <div class="tl-item"><div class="tl-dot"></div><div class="glass p-5 sm:p-6 rounded-2xl"><div class="flex flex-wrap items-center gap-3 mb-3"><span class="badge badge-blue"><iconify-icon icon="lucide:calendar" width="11"></iconify-icon> Ags 2022 – Ags 2023</span></div><h3 class="text-lg font-semibold text-slate-900 mb-1">Rumah CCTV Majalengka</h3><p class="text-sm text-blue-600 font-medium mb-3">Admin Sales & Teknisi Lapangan</p><ul class="space-y-2"><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Mengelola administrasi, pencatatan transaksi, dan kontrol pengeluaran.</li><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Dukungan teknis pelanggan di lokasi maupun jarak jauh.</li><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Instalasi, konfigurasi, dan pemeliharaan CCTV Analog & IP.</li></ul></div></div>
+ <div class="tl-item"><div class="tl-dot"></div><div class="glass p-5 sm:p-6 rounded-2xl"><div class="flex flex-wrap items-center gap-3 mb-3"><span class="badge badge-blue"><iconify-icon icon="lucide:calendar" width="11"></iconify-icon> Ags 2023 – Apr 2025</span></div><h3 class="text-lg font-semibold text-slate-900 mb-1">PT. Kaldu Sari Nabati Indonesia</h3><p class="text-sm text-blue-600 font-medium mb-3">Operator CCTV & Pemeliharaan Teknis</p><ul class="space-y-2"><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Memantau keamanan pabrik melalui pengawasan 24 jam.</li><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Pemeliharaan preventif/korektif, reposisi kamera & konfigurasi ulang jaringan.</li><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Merancang dokumentasi topologi jaringan CCTV.</li></ul></div></div>
+ <div class="tl-item"><div class="tl-dot"></div><div class="glass p-5 sm:p-6 rounded-2xl"><div class="flex flex-wrap items-center gap-3 mb-3"><span class="badge badge-blue"><iconify-icon icon="lucide:calendar" width="11"></iconify-icon> Mei 2025 – Sep 2025</span></div><h3 class="text-lg font-semibold text-slate-900 mb-1">PT LYG Garment Indonesia</h3><p class="text-sm text-blue-600 font-medium mb-3">Quality Control Inspector</p><ul class="space-y-2"><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Memastikan kesesuaian produk dengan standar kualitas.</li><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Mengidentifikasi cacat produksi dan rekomendasi perbaikan.</li><li class="flex gap-3 text-sm text-slate-500 font-light leading-relaxed"><iconify-icon icon="lucide:check" width="14" class="text-blue-500 flex-shrink-0 mt-1"></iconify-icon>Menerapkan standar GMP.</li></ul></div></div>
+ </div>
+ </div>
+ </div>
+
+ <!-- SLIDE 4: PENDIDIKAN -->
+ <div class="slide slide-bg-subtle" id="slide-3">
+ <div class="grid-overlay"></div>
+ <div class="orb" style="width:400px;height:400px;background:#3b82f6;top:0;left:50%;opacity:.06"></div>
+ <div class="slide-inner">
+ <div class="label" data-anim="1"><span class="label-dot"></span>Education</div>
+ <h2 data-anim="2" class="text-3xl sm:text-5xl font-bold tracking-tight mt-3 mb-10 text-slate-900">Pendidikan</h2>
+ <div class="grid md:grid-cols-2 gap-5 max-w-4xl" data-anim="3">
+ <div class="md:col-span-2"><div class="glass p-6 sm:p-8 rounded-2xl relative overflow-hidden"><div class="absolute top-0 right:0 w-40 h-40 bg-blue-500/5 rounded-full -translate-y-1/2 translate-x-1/2 blur-2xl"></div><div class="relative flex flex-col sm:flex-row gap-5 items-start"><div class="w-14 h-14 rounded-2xl bg-blue-500/10 border border-blue-500/15 flex items-center justify-center flex-shrink-0"><iconify-icon icon="lucide:graduation-cap" width="28" class="text-blue-600"></iconify-icon></div><div class="flex-1"><div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 mb-2"><h3 class="text-xl font-semibold text-slate-900">STMIK IKMI Cirebon</h3><span class="text-xs text-slate-400 font-medium">2018 – 2022</span></div><div class="flex flex-wrap items-center gap-3 mb-4"><span class="badge badge-blue"><iconify-icon icon="lucide:award" width="11"></iconify-icon> S1 Teknik Informatika</span><span class="text-sm text-blue-600 font-medium">IPK: 3.32 / 4.00</span></div><div class="mt-4 pt-4 border-t border-slate-200"><a href="https://ojs.dcckotabumi.ac.id/index.php/jik/article/view/311" target="_blank" rel="noopener" class="group inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-blue-500/8 border border-blue-500/12 text-sm font-medium text-blue-600 hover:bg-blue-500/15 hover:text-blue-700 transition-all duration-300"><iconify-icon icon="lucide:book-open-check" width="18" class="group-hover:scale-110 transition-transform"></iconify-icon><span>Jurnal Ilmiah Skripsi</span><iconify-icon icon="lucide:external-link" width="14" class="opacity-50 group-hover:opacity-100 transition-opacity"></iconify-icon></a></div></div></div></div></div>
+ <div><div class="glass p-6 rounded-2xl h-full"><div class="w-12 h-12 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center mb-4"><iconify-icon icon="lucide:book-open" width="24" class="text-blue-600"></iconify-icon></div><h3 class="text-base font-semibold text-slate-900 mb-1">SMK Negeri 1 Majalengka</h3><span class="text-xs text-slate-400 font-medium">2016 – 2018</span><p class="text-sm text-slate-400 font-light mt-3">Teknik Komputer dan Jaringan</p></div></div>
+ <div class="flex flex-col gap-5"><div class="glass p-6 rounded-2xl flex-1"><div class="w-12 h-12 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center mb-4"><iconify-icon icon="lucide:school" width="24" class="text-slate-400"></iconify-icon></div><h3 class="text-base font-semibold text-slate-900 mb-1">SMP Negeri 2 Majalengka</h3><span class="text-xs text-slate-400 font-medium">2013 – 2015</span></div><div class="glass p-6 rounded-2xl flex-1"><div class="w-12 h-12 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center mb-4"><iconify-icon icon="lucide:book-a" width="24" class="text-slate-400"></iconify-icon></div><h3 class="text-base font-semibold text-slate-900 mb-1">SD Negeri Cigasong 1</h3><span class="text-xs text-slate-400 font-medium">2007 – 2012</span></div></div>
+ </div>
+ </div>
+ </div>
+
+ <!-- SLIDE 5: PROJECT (OSINT & PENTEST REPORT) -->
+ <div class="slide slide-bg-accent" id="slide-4">
+ <div class="grid-overlay"></div>
+ <div class="orb" style="width:500px;height:500px;background:#7c3aed;bottom:-100px;right:-50px;opacity:.06"></div>
+ <div class="slide-inner" style="padding-bottom:100px">
+ 	<!-- VULNSCAN DASHBOARD -->
+<div id="vuln-dashboard-box" style="position: relative; height: 650px; overflow: hidden; border-radius: 16px; border: 1px solid rgba(0,0,0,0.1); margin-top: 40px; background: #0a0e14; font-family: 'Fira Code', monospace;">
+    
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VulnScan Dashboard — Dirsearch & Sqlmap</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --bg-primary: #0a0e14;
+            --bg-secondary: #0d1117;
+            --bg-terminal: #080c10;
+            --green-bright: #00ff88;
+            --green-dim: #00cc6a;
+            --cyan: #00e5ff;
+            --red: #ff3b5c;
+            --orange: #ff9f1c;
+            --yellow: #ffd600;
+            --magenta: #e040fb;
+            --gray: #4a5568;
+            --gray-light: #8892a4;
+            --border: #1a2332;
+            --glow-green: 0 0 20px rgba(0, 255, 136, 0.3);
+            --glow-red: 0 0 20px rgba(255, 59, 92, 0.3);
+            --glow-cyan: 0 0 20px rgba(0, 229, 255, 0.3);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            background: var(--bg-primary);
+            color: #c5d0dc;
+            font-family: 'Fira Code', monospace;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* ====== Background Effects ====== */
+        .bg-grid {
+            position: fixed;
+            inset: 0;
+            background-image:
+                linear-gradient(rgba(0,255,136,0.03) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0,255,136,0.03) 1px, transparent 1px);
+            background-size: 40px 40px;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .bg-scanline {
+            position: fixed;
+            inset: 0;
+            background: repeating-linear-gradient(
+                0deg,
+                transparent,
+                transparent 2px,
+                rgba(0,0,0,0.08) 2px,
+                rgba(0,0,0,0.08) 4px
+            );
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .bg-glow {
+            position: fixed;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            filter: blur(150px);
+            opacity: 0.12;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .bg-glow-1 { top: -100px; left: -100px; background: var(--green-bright); }
+        .bg-glow-2 { bottom: -100px; right: -100px; background: var(--cyan); }
+        .bg-glow-3 { top: 50%; left: 50%; transform: translate(-50%,-50%); background: var(--red); opacity: 0.06; }
+
+        /* ====== Header ====== */
+        header {
+            position: relative;
+            z-index: 10;
+            border-bottom: 1px solid var(--border);
+            padding: 14px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(10,14,20,0.85);
+            backdrop-filter: blur(16px);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-icon {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            background: linear-gradient(135deg, var(--green-bright), var(--cyan));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: var(--bg-primary);
+            font-weight: 700;
+            box-shadow: var(--glow-green);
+        }
+
+        .logo-text {
+            font-family: 'Share Tech Mono', monospace;
+            font-size: 20px;
+            color: var(--green-bright);
+            letter-spacing: 2px;
+            text-shadow: 0 0 12px rgba(0,255,136,0.4);
+        }
+
+        .logo-sub {
+            font-size: 11px;
+            color: var(--gray-light);
+            letter-spacing: 1px;
+        }
+
+        .header-status {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .status-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+        }
+
+        .status-badge.scanning {
+            background: rgba(0,255,136,0.1);
+            border: 1px solid rgba(0,255,136,0.3);
+            color: var(--green-bright);
+        }
+
+        .status-badge.target {
+            background: rgba(255,59,92,0.1);
+            border: 1px solid rgba(255,59,92,0.3);
+            color: var(--red);
+        }
+
+        .pulse-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--green-bright);
+            animation: pulse 1.5s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(0,255,136,0.5); }
+            50% { opacity: 0.6; box-shadow: 0 0 0 6px rgba(0,255,136,0); }
+        }
+
+        /* ====== Main Layout ====== */
+        main {
+            position: relative;
+            z-index: 10;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: auto 1fr;
+            gap: 16px;
+            padding: 20px 24px;
+            height: calc(100vh - 67px);
+        }
+
+        /* ====== Target Info Bar ====== */
+        .target-bar {
+            grid-column: 1 / -1;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 12px 20px;
+            background: rgba(13,17,23,0.8);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            backdrop-filter: blur(10px);
+        }
+
+        .target-bar .label {
+            font-size: 11px;
+            color: var(--gray);
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+
+        .target-bar .url {
+            font-size: 14px;
+            color: var(--cyan);
+            font-weight: 600;
+        }
+
+        .target-bar .sep {
+            width: 1px;
+            height: 28px;
+            background: var(--border);
+        }
+
+        .target-stat {
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .target-stat .val {
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .target-stat .val.green { color: var(--green-bright); }
+        .target-stat .val.red { color: var(--red); }
+        .target-stat .val.orange { color: var(--orange); }
+        .target-stat .val.cyan { color: var(--cyan); }
+
+        /* ====== Terminal Panels ====== */
+        .terminal-panel {
+            display: flex;
+            flex-direction: column;
+            background: var(--bg-terminal);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .terminal-panel::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+        }
+
+        .terminal-panel.dirsearch::before {
+            background: linear-gradient(90deg, transparent, var(--green-bright), transparent);
+        }
+
+        .terminal-panel.sqlmap::before {
+            background: linear-gradient(90deg, transparent, var(--red), transparent);
+        }
+
+        .terminal-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 10px 16px;
+            background: rgba(13,17,23,0.9);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .terminal-header-left {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .terminal-dots {
+            display: flex;
+            gap: 6px;
+        }
+
+        .terminal-dots span {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+        }
+
+        .terminal-dots span:nth-child(1) { background: #ff5f57; }
+        .terminal-dots span:nth-child(2) { background: #febc2e; }
+        .terminal-dots span:nth-child(3) { background: #28c840; }
+
+        .terminal-title {
+            font-size: 12px;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .terminal-title.dirsearch-title { color: var(--green-bright); }
+        .terminal-title.sqlmap-title { color: var(--red); }
+
+        .terminal-header-right {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .scan-time {
+            font-size: 11px;
+            color: var(--gray);
+        }
+
+        .terminal-body {
+            flex: 1;
+            padding: 14px 16px;
+            overflow-y: auto;
+            font-size: 12px;
+            line-height: 1.7;
+            scroll-behavior: smooth;
+        }
+
+        .terminal-body::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        .terminal-body::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .terminal-body::-webkit-scrollbar-thumb {
+            background: var(--gray);
+            border-radius: 3px;
+        }
+
+        /* ====== Terminal Line Styles ====== */
+        .line { white-space: pre-wrap; word-break: break-all; }
+        .line-info { color: var(--gray-light); }
+        .line-success { color: var(--green-bright); }
+        .line-warning { color: var(--orange); }
+        .line-danger { color: var(--red); }
+        .line-cyan { color: var(--cyan); }
+        .line-yellow { color: var(--yellow); }
+        .line-magenta { color: var(--magenta); }
+        .line-dim { color: var(--gray); }
+        .line-bold { font-weight: 700; }
+        .line-banner { color: var(--green-bright); font-weight: 700; }
+        .line-banner-red { color: var(--red); font-weight: 700; }
+
+        .cursor-blink {
+            display: inline-block;
+            width: 8px;
+            height: 14px;
+            background: var(--green-bright);
+            animation: blink 1s step-end infinite;
+            vertical-align: text-bottom;
+        }
+
+        @keyframes blink {
+            50% { opacity: 0; }
+        }
+
+        /* ====== Progress Bar in Terminal ====== */
+        .progress-wrap {
+            margin: 6px 0;
+        }
+
+        .progress-bar-bg {
+            display: inline-block;
+            width: 200px;
+            height: 10px;
+            background: rgba(255,255,255,0.06);
+            border-radius: 5px;
+            overflow: hidden;
+            vertical-align: middle;
+        }
+
+        .progress-bar-fill {
+            height: 100%;
+            border-radius: 5px;
+            transition: width 0.3s ease;
+        }
+
+        .progress-bar-fill.green { background: linear-gradient(90deg, var(--green-dim), var(--green-bright)); }
+        .progress-bar-fill.red { background: linear-gradient(90deg, #cc2e4a, var(--red)); }
+
+        /* ====== Vulnerability Card ====== */
+        .vuln-card {
+            margin: 8px 0;
+            padding: 10px 14px;
+            border-radius: 8px;
+            border-left: 3px solid var(--red);
+            background: rgba(255,59,92,0.06);
+        }
+
+        .vuln-card .vuln-title {
+            color: var(--red);
+            font-weight: 700;
+            font-size: 12px;
+            margin-bottom: 4px;
+        }
+
+        .vuln-card .vuln-detail {
+            color: var(--gray-light);
+            font-size: 11px;
+            line-height: 1.6;
+        }
+
+        .found-path {
+            display: inline-block;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 11px;
+            margin: 2px 4px 2px 0;
+        }
+
+        .found-path.status-200 {
+            background: rgba(0,255,136,0.1);
+            color: var(--green-bright);
+            border: 1px solid rgba(0,255,136,0.2);
+        }
+
+        .found-path.status-301 {
+            background: rgba(0,229,255,0.1);
+            color: var(--cyan);
+            border: 1px solid rgba(0,229,255,0.2);
+        }
+
+        .found-path.status-403 {
+            background: rgba(255,159,28,0.1);
+            color: var(--orange);
+            border: 1px solid rgba(255,159,28,0.2);
+        }
+
+        /* ====== Bottom Status Bar ====== */
+        .bottom-bar {
+            grid-column: 1 / -1;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 8px 16px;
+            background: rgba(13,17,23,0.8);
+            border: 1px solid var(--border);
+            border-radius: 10px;
+            font-size: 11px;
+            color: var(--gray);
+        }
+
+        .bottom-bar-left, .bottom-bar-right {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .bottom-bar .highlight {
+            color: var(--green-bright);
+            font-weight: 600;
+        }
+
+        /* ====== Floating Particles ====== */
+        .particle {
+            position: fixed;
+            width: 2px;
+            height: 2px;
+            background: var(--green-bright);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 0;
+            opacity: 0;
+            animation: float-particle linear infinite;
+        }
+
+        @keyframes float-particle {
+            0% { opacity: 0; transform: translateY(100vh); }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% { opacity: 0; transform: translateY(-20px); }
+        }
+
+        /* ====== Responsive ====== */
+        @media (max-width: 900px) {
+            main {
+                grid-template-columns: 1fr;
+                grid-template-rows: auto 1fr 1fr auto;
+                height: auto;
+                min-height: calc(100vh - 67px);
+            }
+            .terminal-panel {
+                min-height: 400px;
+            }
+        }
+
+        /* ====== Typing animation ====== */
+        .line-hidden { display: none; }
+
+        /* ====== Glow animation for vuln count ====== */
+        @keyframes glow-red {
+            0%, 100% { text-shadow: 0 0 8px rgba(255,59,92,0.5); }
+            50% { text-shadow: 0 0 20px rgba(255,59,92,0.9); }
+        }
+
+        .vuln-count-glow {
+            animation: glow-red 2s ease-in-out infinite;
+        }
+
+        @keyframes glow-green {
+            0%, 100% { text-shadow: 0 0 8px rgba(0,255,136,0.4); }
+            50% { text-shadow: 0 0 18px rgba(0,255,136,0.8); }
+        }
+
+        .scan-active-glow {
+            animation: glow-green 2s ease-in-out infinite;
+        }
+
+        /* Table-like display in sqlmap */
+        .sqlmap-table {
+            margin: 6px 0;
+            border-collapse: collapse;
+            font-size: 11px;
+        }
+        .sqlmap-table td {
+            padding: 2px 10px 2px 0;
+        }
+        .sqlmap-table td:first-child {
+            color: var(--gray);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Background Effects -->
+    <div class="bg-grid"></div>
+    <div class="bg-scanline"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo-area">
+            <div class="logo-icon"><i class="fas fa-shield-halved"></i></div>
+            <div>
+                <div class="logo-text">VULNSCAN DASHBOARD</div>
+                <div class="logo-sub">Web Vulnerability Scanner Interface</div>
+            </div>
+        </div>
+        <div class="header-status">
+            <div class="status-badge scanning">
+                <span class="pulse-dot"></span>
+                SCANNING
+            </div>
+            <div class="status-badge target">
+                <i class="fas fa-crosshairs"></i>
+                testphp.vulnweb.com
+            </div>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <!-- Target Info Bar -->
+        <div class="target-bar">
+            <div class="target-stat">
+                <span class="label">Target</span>
+                <span class="url">https://testphp.vulnweb.com</span>
+            </div>
+            <div class="sep"></div>
+            <div class="target-stat">
+                <span class="label">IP Address</span>
+                <span class="val cyan">44.228.249.3</span>
+            </div>
+            <div class="sep"></div>
+            <div class="target-stat">
+                <span class="label">Directories Found</span>
+                <span class="val green" id="dir-count">0</span>
+            </div>
+            <div class="sep"></div>
+            <div class="target-stat">
+                <span class="label">Vulnerabilities</span>
+                <span class="val red vuln-count-glow" id="vuln-count">0</span>
+            </div>
+            <div class="sep"></div>
+            <div class="target-stat">
+                <span class="label">Elapsed</span>
+                <span class="val orange" id="elapsed-time">00:00</span>
+            </div>
+        </div>
+
+        <!-- Dirsearch Terminal -->
+        <div class="terminal-panel dirsearch">
+            <div class="terminal-header">
+                <div class="terminal-header-left">
+                    <div class="terminal-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="terminal-title dirsearch-title">
+                        <i class="fas fa-folder-open"></i> DIRSEARCH
+                    </span>
+                </div>
+                <div class="terminal-header-right">
+                    <span class="scan-time" id="dir-time">Running...</span>
+                </div>
+            </div>
+            <div class="terminal-body" id="dir-output"></div>
+        </div>
+
+        <!-- Sqlmap Terminal -->
+        <div class="terminal-panel sqlmap">
+            <div class="terminal-header">
+                <div class="terminal-header-left">
+                    <div class="terminal-dots">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <span class="terminal-title sqlmap-title">
+                        <i class="fas fa-database"></i> SQLMAP
+                    </span>
+                </div>
+                <div class="terminal-header-right">
+                    <span class="scan-time" id="sql-time">Running...</span>
+                </div>
+            </div>
+            <div class="terminal-body" id="sql-output"></div>
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="bottom-bar">
+            <div class="bottom-bar-left">
+                <span><i class="fas fa-terminal"></i> Tools: <span class="highlight">Dirsearch v0.4.3</span> | <span class="highlight">Sqlmap v1.8</span></span>
+                <span><i class="fas fa-clock"></i> Started: <span class="highlight" id="start-time">--:--:--</span></span>
+            </div>
+            <div class="bottom-bar-right">
+                <span>Threads: <span class="highlight">30</span></span>
+                <span>Wordlist: <span class="highlight">common.txt</span></span>
+                <span>Severity: <span style="color:var(--red);font-weight:700;">HIGH</span></span>
+            </div>
+        </div>
+    </main>
+
+    <!-- Floating Particles -->
+    <script>
+        // Buat partikel mengambang
+        (function createParticles() {
+            const count = 25;
+            for (let i = 0; i < count; i++) {
+                const p = document.createElement('div');
+                p.className = 'particle';
+                p.style.left = Math.random() * 100 + '%';
+                p.style.animationDuration = (8 + Math.random() * 15) + 's';
+                p.style.animationDelay = (Math.random() * 10) + 's';
+                p.style.width = p.style.height = (1 + Math.random() * 2) + 'px';
+                if (Math.random() > 0.6) p.style.background = '#00e5ff';
+                document.body.appendChild(p);
+            }
+        })();
+    </script>
+
+    <!-- Scanner Simulation -->
+    <script>
+        const dirOutput = document.getElementById('dir-output');
+        const sqlOutput = document.getElementById('sql-output');
+        const dirCountEl = document.getElementById('dir-count');
+        const vulnCountEl = document.getElementById('vuln-count');
+        const elapsedEl = document.getElementById('elapsed-time');
+        const dirTimeEl = document.getElementById('dir-time');
+        const sqlTimeEl = document.getElementById('sql-time');
+        const startTimeEl = document.getElementById('start-time');
+
+        let dirCount = 0;
+        let vulnCount = 0;
+        const startTime = new Date();
+        startTimeEl.textContent = startTime.toLocaleTimeString();
+
+        // Timer
+        setInterval(() => {
+            const diff = Math.floor((Date.now() - startTime.getTime()) / 1000);
+            const m = String(Math.floor(diff / 60)).padStart(2, '0');
+            const s = String(diff % 60).padStart(2, '0');
+            elapsedEl.textContent = m + ':' + s;
+        }, 1000);
+
+        // Helper: tambah baris ke terminal
+        function addLine(container, text, cls = 'line-info', delay = 0) {
+            return new Promise(resolve => {
+                setTimeout(() => {
+                    const div = document.createElement('div');
+                    div.className = 'line ' + cls;
+                    div.textContent = text;
+                    container.appendChild(div);
+                    container.scrollTop = container.scrollHeight;
+                    resolve();
+                }, delay);
+            });
+        }
+
+        // Helper: tambah HTML ke terminal
+        function addHTML(container, html, delay = 0) {
+            return new Promise(resolve => {
+                setTimeout(() => {
+                    const div = document.createElement('div');
+                    div.innerHTML = html;
+                    container.appendChild(div);
+                    container.scrollTop = container.scrollHeight;
+                    resolve();
+                }, delay);
+            });
+        }
+
+        // ====== DIRSEARCH SIMULATION ======
+        async function runDirsearch() {
+            const dirLines = [
+                { text: '  _|. _ _  _  _  _ _|_    v0.4.3', cls: 'line-banner' },
+                { text: ' (_||| _) (/_(_|| (_| ', cls: 'line-banner' },
+                { text: '', cls: 'line-info' },
+                { text: 'Extensions: php | HTTP method: GET | Threads: 30 | Wordlist size: 4600', cls: 'line-dim' },
+                { text: '', cls: 'line-info' },
+                { text: 'Target: https://testphp.vulnweb.com/', cls: 'line-cyan' },
+                { text: '', cls: 'line-info' },
+                { text: '[13:24:01] Starting:', cls: 'line-info' },
+            ];
+
+            for (const l of dirLines) {
+                await addLine(dirOutput, l.text, l.cls, 120);
+            }
+
+            // Simulasi progress dan hasil
+            const dirResults = [
+                { path: '/', status: 200, size: '4.2KB' },
+                { path: '/admin/', status: 301, size: '185B' },
+                { path: '/cgi-bin/', status: 403, size: '274B' },
+                { path: '/images/', status: 301, size: '183B' },
+                { path: '/css/', status: 301, size: '178B' },
+                { path: '/js/', status: 301, size: '176B' },
+                { path: '/listproducts.php', status: 200, size: '2.8KB' },
+                { path: '/showimage.php', status: 200, size: '1.1KB' },
+                { path: '/artists.php', status: 200, size: '3.5KB' },
+                { path: '/artwork.php', status: 200, size: '3.1KB' },
+                { path: '/cart.php', status: 200, size: '2.4KB' },
+                { path: '/guestbook.php', status: 200, size: '4.7KB' },
+                { path: '/AJAX/', status: 301, size: '180B' },
+                { path: '/AJAX/infoartist.php', status: 200, size: '1.9KB' },
+                { path: '/AJAX/infocategories.php', status: 200, size: '2.1KB' },
+                { path: '/AJAX/showxml.php', status: 200, size: '890B' },
+                { path: '/search.php', status: 200, size: '3.2KB' },
+                { path: '/login.php', status: 200, size: '2.6KB' },
+                { path: '/userinfo.php', status: 200, size: '3.8KB' },
+                { path: '/userinfo.php', status: 200, size: '3.8KB' },
+                { path: '/secure/', status: 403, size: '274B' },
+                { path: '/server-status/', status: 403, size: '274B' },
+                { path: '/console/', status: 403, size: '274B' },
+                { path: '/manager/', status: 403, size: '274B' },
+                { path: '/docs/', status: 301, size: '179B' },
+                { path: '/icons/', status: 301, size: '178B' },
+                { path: '/Tags/', status: 301, size: '177B' },
+                { path: '/source/', status: 301, size: '180B' },
+                { path: '/CVS/', status: 403, size: '274B' },
+                { path: '/index.php', status: 200, size: '4.2KB' },
+            ];
+
+            let progress = 0;
+            const totalDirs = dirResults.length;
+
+            for (let i = 0; i < totalDirs; i++) {
+                const r = dirResults[i];
+                const timestamp = `[13:24:${String(2 + i).padStart(2, '0')}]`;
+                let statusCls = 'line-success';
+                let statusTag = '200';
+                if (r.status === 301) { statusCls = 'line-cyan'; statusTag = '301'; }
+                if (r.status === 403) { statusCls = 'line-warning'; statusTag = '403'; }
+
+                progress = Math.round(((i + 1) / totalDirs) * 100);
+
+                // Baris hasil
+                const lineText = `${timestamp}  ${String(r.status).padStart(3)}   ${r.size.padStart(7)}   ${r.path}`;
+                await addLine(dirOutput, lineText, statusCls, 180 + Math.random() * 250);
+
+                if (r.status === 200 || r.status === 301) {
+                    dirCount++;
+                    dirCountEl.textContent = dirCount;
+                }
+            }
+
+            // Ringkasan
+            await addLine(dirOutput, '', 'line-info', 300);
+            await addLine(dirOutput, '─'.repeat(58), 'line-dim', 200);
+            await addLine(dirOutput, 'Scan completed. Results:', 'line-banner', 300);
+            await addLine(dirOutput, `  200 OK       : ${dirResults.filter(r=>r.status===200).length} resources`, 'line-success', 200);
+            await addLine(dirOutput, `  301 Redirect : ${dirResults.filter(r=>r.status===301).length} resources`, 'line-cyan', 200);
+            await addLine(dirOutput, `  403 Forbidden : ${dirResults.filter(r=>r.status===403).length} resources`, 'line-warning', 200);
+            await addLine(dirOutput, '', 'line-info', 100);
+            await addLine(dirOutput, 'Interesting endpoints for SQL injection testing:', 'line-danger', 400);
+
+            const sqliTargets = [
+                '/listproducts.php?cat=',
+                '/showimage.php?id=',
+                '/artists.php?artist=',
+                '/artwork.php?id=',
+                '/search.php?q=',
+                '/userinfo.php?uname=',
+                '/AJAX/infoartist.php?id=',
+            ];
+
+            for (const t of sqliTargets) {
+                await addHTML(dirOutput,
+                    `<span class="found-path status-200" style="margin-top:4px;display:inline-block;"><i class="fas fa-syringe" style="margin-right:4px;"></i>${t}</span>`,
+                    150
+                );
+            }
+
+            dirTimeEl.textContent = 'Completed';
+            dirTimeEl.style.color = '#00ff88';
+        }
+
+
+        // ====== SQLMAP SIMULATION ======
+        async function runSqlmap() {
+            const sqlLines = [
+                { text: '', cls: 'line-info' },
+                { text: '        ___', cls: 'line-banner-red' },
+                { text: '       __H__', cls: 'line-banner-red' },
+                { text: ' ___ ___[,]_____ ___ ___  {1.8#stable}', cls: 'line-banner-red' },
+                { text: '|_ -| . [.]     | .\'| . |', cls: 'line-banner-red' },
+                { text: '|___|_  ["]_|_|_|__,|  _|', cls: 'line-banner-red' },
+                { text: '      |_|V...       |_|  https://sqlmap.org', cls: 'line-banner-red' },
+                { text: '', cls: 'line-info' },
+                { text: '[!] legal disclaimer: Usage of sqlmap for attacking targets without prior consent is illegal.', cls: 'line-warning' },
+                { text: '', cls: 'line-info' },
+                { text: '[*] starting @ 13:24:05 /2024-12-15/', cls: 'line-dim' },
+                { text: '', cls: 'line-info' },
+            ];
+
+            for (const l of sqlLines) {
+                await addLine(sqlOutput, l.text, l.cls, 100);
+            }
+
+            // Fase 1: Koneksi & deteksi
+            await addLine(sqlOutput, '[13:24:05] [INFO] testing connection to the target URL', 'line-info', 600);
+            await addLine(sqlOutput, '[13:24:05] [INFO] checking if the target is protected by WAF/IPS', 'line-info', 500);
+            await addLine(sqlOutput, '[13:24:06] [INFO] testing if the target URL content is stable', 'line-info', 400);
+            await addLine(sqlOutput, '[13:24:06] [INFO] target URL content is stable', 'line-success', 300);
+            await addLine(sqlOutput, '', 'line-info', 100);
+            await addLine(sqlOutput, '[13:24:06] [INFO] testing if GET parameter \'cat\' is dynamic', 'line-info', 500);
+            await addLine(sqlOutput, '[13:24:06] [INFO] GET parameter \'cat\' appears to be dynamic', 'line-success', 400);
+            await addLine(sqlOutput, '', 'line-info', 100);
+
+            // Fase 2: SQL injection testing
+            await addLine(sqlOutput, '[13:24:07] [INFO] heuristic (basic) test shows that GET parameter \'cat\' might be injectable (possible DBMS: \'MySQL\')', 'line-warning', 800);
+            await addLine(sqlOutput, '[13:24:07] [INFO] heuristic (XSS) test shows that GET parameter \'cat\' might be vulnerable to cross-site scripting attacks', 'line-warning', 500);
+            await addLine(sqlOutput, '[13:24:07] [INFO] testing for SQL injection on GET parameter \'cat\'', 'line-info', 400);
+            await addLine(sqlOutput, '  [13:24:07] [INFO] testing \'AND boolean-based blind - WHERE or HAVING clause\'', 'line-dim', 300);
+            await addLine(sqlOutput, '  [13:24:08] [INFO] testing \'Boolean-based blind - Parameter replace\'', 'line-dim', 250);
+            await addLine(sqlOutput, '  [13:24:08] [INFO] testing \'MySQL >= 5.0.12 AND time-based blind\'', 'line-dim', 250);
+            await addLine(sqlOutput, '', 'line-info', 100);
+
+            // INJECTION FOUND!
+            await addLine(sqlOutput, '[13:24:09] [CRITICAL] GET parameter \'cat\' is vulnerable. Do you want to keep testing?', 'line-danger', 900);
+
+            vulnCount++;
+            vulnCountEl.textContent = vulnCount;
+
+            // Vuln card
+            await addHTML(sqlOutput, `
+                <div class="vuln-card">
+                    <div class="vuln-title"><i class="fas fa-skull-crossbones"></i> SQL INJECTION DETECTED</div>
+                    <div class="vuln-detail">
+                        Parameter: <span style="color:#00e5ff;">cat</span><br>
+                        Type: <span style="color:#ff3b5c;">Boolean-based blind | Time-based blind | UNION query</span><br>
+                        Title: <span style="color:#ffd600;">AND boolean-based blind - WHERE or HAVING clause</span><br>
+                        Payload: <span style="color:#00ff88;">cat=1 AND 4563=4563</span>
+                    </div>
+                </div>
+            `, 600);
+
+            await addLine(sqlOutput, '', 'line-info', 200);
+            await addLine(sqlOutput, '[13:24:10] [INFO] testing \'Generic UNION query (NULL) - 1 to 20 columns\'', 'line-info', 400);
+            await addLine(sqlOutput, '[13:24:10] [INFO] automatically extending range for UNION query injection technique', 'line-dim', 300);
+            await addLine(sqlOutput, '[13:24:11] [INFO] target URL appears to have 11 columns in query', 'line-success', 500);
+            await addLine(sqlOutput, '', 'line-info', 100);
+
+            // UNION based
+            await addLine(sqlOutput, '[13:24:11] [CRITICAL] GET parameter \'cat\' is vulnerable (UNION query)', 'line-danger', 700);
+
+            vulnCount++;
+            vulnCountEl.textContent = vulnCount;
+
+            await addHTML(sqlOutput, `
+                <div class="vuln-card">
+                    <div class="vuln-title"><i class="fas fa-skull-crossbones"></i> UNION QUERY SQL INJECTION</div>
+                    <div class="vuln-detail">
+                        Parameter: <span style="color:#00e5ff;">cat</span><br>
+                        Type: <span style="color:#ff3b5c;">UNION query</span><br>
+                        Title: <span style="color:#ffd600;">Generic UNION query (NULL)</span><br>
+                        Payload: <span style="color:#00ff88;">cat=-1 UNION SELECT 1,2,3,4,5,6,7,8,9,10,11--</span>
+                    </div>
+                </div>
+            `, 500);
+
+            await addLine(sqlOutput, '', 'line-info', 200);
+
+            // Backend DBMS
+            await addLine(sqlOutput, '[13:24:12] [INFO] the back-end DBMS is \'MySQL\'', 'line-success', 600);
+            await addLine(sqlOutput, '[13:24:12] [INFO] back-end DBMS: MySQL >= 5.6', 'line-info', 300);
+            await addLine(sqlOutput, '[13:24:12] [INFO] fetching database names', 'line-info', 500);
+
+            // Database list
+            await addLine(sqlOutput, 'available databases [3]:', 'line-cyan', 400);
+            const dbs = [
+                { name: 'information_schema', entries: 79 },
+                { name: 'mysql', entries: 31 },
+                { name: 'acuart', entries: 8 },
+            ];
+            for (const db of dbs) {
+                await addLine(sqlOutput, `  [*] ${db.name} (${db.entries} tables)`, 'line-success', 250);
+            }
+
+            vulnCount++;
+            vulnCountEl.textContent = vulnCount;
+
+            await addLine(sqlOutput, '', 'line-info', 200);
+            await addLine(sqlOutput, '[13:24:13] [INFO] fetching tables for database \'acuart\'', 'line-info', 500);
+            await addLine(sqlOutput, 'Database: acuart', 'line-cyan', 300);
+            await addLine(sqlOutput, '[8 tables]', 'line-cyan', 200);
+
+            const tables = ['artists', 'arts', 'cart', 'categ', 'featured', 'guestbook', 'logs', 'users'];
+            for (const t of tables) {
+                await addLine(sqlOutput, `  +-----------+`, 'line-dim', 80);
+                await addLine(sqlOutput, `  | ${t.padEnd(9)} |`, t === 'users' ? 'line-danger' : 'line-success', 80);
+            }
+            await addLine(sqlOutput, `  +-----------+`, 'line-dim', 80);
+
+            await addLine(sqlOutput, '', 'line-info', 300);
+            await addLine(sqlOutput, '[13:24:14] [INFO] fetching columns for table \'users\' in database \'acuart\'', 'line-info', 500);
+            await addLine(sqlOutput, 'Database: acuart', 'line-cyan', 200);
+            await addLine(sqlOutput, 'Table: users', 'line-danger', 200);
+            await addLine(sqlOutput, '[8 columns]', 'line-cyan', 200);
+
+            const cols = [
+                { col: 'cart', type: 'varchar(50)' },
+                { col: 'cc', type: 'varchar(50)' },
+                { col: 'email', type: 'varchar(50)' },
+                { col: 'name', type: 'varchar(100)' },
+                { col: 'pass', type: 'varchar(50)' },
+                { col: 'phone', type: 'varchar(50)' },
+                { col: 'uname', type: 'varchar(50)' },
+                { col: 'address', type: 'varchar(50)' },
+            ];
+
+            for (const c of cols) {
+                const isSensitive = ['cc', 'pass', 'email', 'phone'].includes(c.col);
+                await addLine(sqlOutput,
+                    `  +----------+-------------+`,
+                    'line-dim', 60
+                );
+                await addLine(sqlOutput,
+                    `  | ${c.col.padEnd(8)} | ${c.type.padEnd(11)} |`,
+                    isSensitive ? 'line-danger' : 'line-success', 60
+                );
+            }
+            await addLine(sqlOutput, `  +----------+-------------+`, 'line-dim', 60);
+
+            await addLine(sqlOutput, '', 'line-info', 300);
+            await addLine(sqlOutput, '[13:24:15] [WARNING] sensitive data detected in columns: cc, pass, email', 'line-danger', 600);
+
+            vulnCount++;
+            vulnCountEl.textContent = vulnCount;
+
+            await addHTML(sqlOutput, `
+                <div class="vuln-card">
+                    <div class="vuln-title"><i class="fas fa-user-secret"></i> SENSITIVE DATA EXPOSURE</div>
+                    <div class="vuln-detail">
+                        Table: <span style="color:#00e5ff;">acuart.users</span><br>
+                        Sensitive columns: <span style="color:#ff3b5c;">cc (credit card), pass (password), email, phone</span><br>
+                        Risk: <span style="color:#ff3b5c;">CRITICAL</span> — PII dan data finansial terekspos
+                    </div>
+                </div>
+            `, 500);
+
+            await addLine(sqlOutput, '', 'line-info', 200);
+            await addLine(sqlOutput, '[13:24:16] [INFO] fetching entries for table \'users\'', 'line-info', 500);
+            await addLine(sqlOutput, 'Database: acuart', 'line-cyan', 200);
+            await addLine(sqlOutput, 'Table: users', 'line-danger', 200);
+            await addLine(sqlOutput, '[5 entries]', 'line-cyan', 200);
+
+            // User data (dummy)
+            const users = [
+                { uname: 'admin', pass: 'admin123', email: 'admin@test.com', cc: '4111-XXXX-XXXX-1111' },
+                { uname: 'testuser', pass: 'test123', email: 'test@vulnweb.com', cc: '5500-XXXX-XXXX-2222' },
+                { uname: 'jsmith', pass: 'smith456', email: 'jsmith@mail.com', cc: '3400-XXXX-XXXX-3333' },
+                { uname: 'derek', pass: 'derek789', email: 'derek@acme.com', cc: '6011-XXXX-XXXX-4444' },
+                { uname: 'sgarcia', pass: 'garcia321', email: 'sgarcia@web.com', cc: '3000-XXXX-XXXX-5555' },
+            ];
+
+            for (const u of users) {
+                await addLine(sqlOutput, `  uname: '${u.uname}' | pass: '${u.pass}' | email: '${u.email}' | cc: '${u.cc}'`, 'line-danger', 200);
+            }
+
+            await addLine(sqlOutput, '', 'line-info', 300);
+
+            // Final summary
+            await addLine(sqlOutput, '─'.repeat(58), 'line-dim', 200);
+            await addLine(sqlOutput, '', 'line-info', 100);
+            await addLine(sqlOutput, '[*] sqlmap finished @ 13:24:18 /2024-12-15/', 'line-info', 300);
+            await addLine(sqlOutput, '', 'line-info', 100);
+
+            await addHTML(sqlOutput, `
+                <div class="vuln-card" style="border-left-color:#ff9f1c;background:rgba(255,159,28,0.06);">
+                    <div class="vuln-title" style="color:#ff9f1c;"><i class="fas fa-chart-bar"></i> SCAN SUMMARY</div>
+                    <div class="vuln-detail">
+                        Target: <span style="color:#00e5ff;">https://testphp.vulnweb.com/listproducts.php?cat=1</span><br>
+                        Vulnerable parameter: <span style="color:#ff3b5c;">cat</span><br>
+                        Injection types: <span style="color:#ffd600;">Boolean-based blind, Time-based blind, UNION query</span><br>
+                        Backend DBMS: <span style="color:#00ff88;">MySQL >= 5.6</span><br>
+                        Databases found: <span style="color:#00ff88;">3</span> (information_schema, mysql, acuart)<br>
+                        Users table dumped: <span style="color:#ff3b5c;">5 records with PII &amp; credit card data</span><br>
+                        Overall severity: <span style="color:#ff3b5c;font-weight:700;">CRITICAL</span>
+                    </div>
+                </div>
+            `, 400);
+
+            sqlTimeEl.textContent = 'Completed';
+            sqlTimeEl.style.color = '#ff3b5c';
+        }
+
+        // Jalankan kedua scanner secara paralel
+        // Sqlmap dimulai sedikit setelah dirsearch
+        runDirsearch();
+        setTimeout(() => runSqlmap(), 2500);
+    </script>
+</body>
+</html>
+
+</div>
+ <div class="label label-purple" data-anim="1"><span class="label-dot"></span>Security & OSINT Project</div>
+ <h2 data-anim="2" class="text-3xl sm:text-5xl font-bold tracking-tight mt-3 mb-3 text-slate-900">Project Keamanan & OSINT</h2>
+ <p data-anim="3" class="text-sm text-slate-500 font-light mb-8 max-w-2xl">Implementasi praktik keamanan siber dan OSINT untuk mengidentifikasi kerentanan serta mengumpulkan informasi dari target yang sah.</p>
+ 
+ <!-- PROJECT 1: Lab Pribadi -->
+ <div class="glass p-5 sm:p-6 rounded-2xl mb-5 max-w-4xl" data-anim="3">
+ <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4">
+ <h3 class="text-lg font-semibold text-slate-900">Target: Lab Pribadi (Authorized)</h3>
+ <div class="flex gap-2">
+ <span class="badge badge-green"><iconify-icon icon="lucide:shield-check" width="11"></iconify-icon> Audit Selesai</span>
+ <span class="badge badge-blue"><iconify-icon icon="lucide:calendar" width="11"></iconify-icon> 2025</span>
+ </div>
+ </div>
+ <p class="text-sm text-slate-500 font-light mb-4">Berhasil mengidentifikasi 4 celah keamanan kritis dan memberikan rekomendasi perbaikan untuk mencegah akses tidak sah dan kebocoran data.</p>
+ <div class="flex flex-wrap gap-2">
+ <span class="pill pill-blue"><iconify-icon icon="lucide:scan-line" width="12"></iconify-icon> Vulnerability Assessment</span>
+ <span class="pill pill-purple"><iconify-icon icon="lucide:shield" width="12"></iconify-icon> Penetration Testing</span>
+ <span class="pill pill-green"><iconify-icon icon="lucide:file-check" width="12"></iconify-icon> Security Audit Report</span>
+ </div>
+ </div>
+
+ <!-- PROJECT 2: OSINT & Web Scanning (BARU) -->
+ <div class="glass p-5 sm:p-6 rounded-2xl mb-5 max-w-4xl" data-anim="4">
+ <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-2 mb-4">
+ <h3 class="text-lg font-semibold text-slate-900">Target: Website Assessment (OSINT & Scanning)</h3>
+ <div class="flex gap-2">
+ <span class="badge badge-purple"><iconify-icon icon="lucide:search" width="11"></iconify-icon> OSINT</span>
+ <span class="badge badge-blue"><iconify-icon icon="lucide:calendar" width="11"></iconify-icon> 2025</span>
+ </div>
+ </div>
+ <p class="text-sm text-slate-500 font-light mb-4">Melakukan pengumpulan informasi (OSINT) dan pemindaian kerentanan pada website target untuk menemukan direktori tersembunyi dan celah keamanan database.</p>
+ <div class="flex flex-wrap gap-2 mb-4">
+ <span class="pill pill-blue"><iconify-icon icon="lucide:folder-search" width="12"></iconify-icon> Dirsearch</span>
+ <span class="pill pill-purple"><iconify-icon icon="lucide:database" width="12"></iconify-icon> SQLmap</span>
+ <span class="pill pill-green"><iconify-icon icon="lucide:file-check" width="12"></iconify-icon> Reporting</span>
+ </div>
+ <div class="grid sm:grid-cols-2 gap-3">
+ <div class="p-3 rounded-xl" style="background:rgba(0,0,0,.02); border:1px solid rgba(0,0,0,.04)">
+ <h4 class="text-xs font-bold text-slate-700 mb-1">Directory Fuzzing (Dirsearch)</h4>
+ <p class="text-[10px] text-slate-400 font-light leading-relaxed">Berhasil mengidentifikasi direktori dan file sensitif yang tidak terlindungi (seperti panel admin dan file backup) yang berpotensi dieksploitasi.</p>
+ </div>
+ <div class="p-3 rounded-xl" style="background:rgba(0,0,0,.02); border:1px solid rgba(0,0,0,.04)">
+ <h4 class="text-xs font-bold text-slate-700 mb-1">SQL Injection Testing (SQLmap)</h4>
+ <p class="text-[10px] text-slate-400 font-light leading-relaxed">Menguji parameter input terhadap serangan SQL Injection. Menemukan titik rentan yang berpotensi membocorkan data database secara otomatis.</p>
+ </div>
+ </div>
+ </div>
+
+ <div class="grid md:grid-cols-2 gap-5 max-w-4xl" data-anim="5">
+ <div class="glass p-5 rounded-2xl">
+ <div class="flex items-center gap-2 mb-3">
+ <span class="badge badge-amber">Risiko Tinggi</span>
+ <h4 class="text-sm font-semibold text-slate-800">Pengujian Akses Tidak Sah</h4>
+ </div>
+ <p class="text-xs text-slate-500 font-light leading-relaxed">Menguji apakah halaman administrator dan data sensitif bisa diakses oleh pihak luar tanpa login. Sistem berhasil diperbaiki agar hanya bisa diakses oleh pihak berwenang.</p>
+ </div>
+ <div class="glass p-5 rounded-2xl">
+ <div class="flex items-center gap-2 mb-3">
+ <span class="badge badge-purple">Risiko Sedang</span>
+ <h4 class="text-sm font-semibold text-slate-800">Pencegahan Bocornya Data</h4>
+ </div>
+ <p class="text-xs text-slate-500 font-light leading-relaxed">Memastikan informasi sensitif perusahaan (seperti versi sistem dan data internal) tidak terekspos ke internet publik yang bisa disalahgunakan.</p>
+ </div>
+ <div class="glass p-5 rounded-2xl">
+ <div class="flex items-center gap-2 mb-3">
+ <span class="badge badge-amber">Risiko Tinggi</span>
+ <h4 class="text-sm font-semibold text-slate-800">Pengujian Keamanan Database</h4>
+ </div>
+ <p class="text-xs text-slate-500 font-light leading-relaxed">Mengamankan jalur masuk pusat data agar tidak bisa diretas secara otomatis oleh botnet dari internet. Port akses langsung telah ditutup.</p>
+ </div>
+ <div class="glass p-5 rounded-2xl">
+ <div class="flex items-center gap-2 mb-3">
+ <span class="badge badge-blue">Risiko Rendah</span>
+ <h4 class="text-sm font-semibold text-slate-800">Audit Panel Kontrol</h4>
+ </div>
+ <p class="text-xs text-slate-500 font-light leading-relaxed">Menguji keamanan sistem pengelolaan server. Akses kini dibatasi hanya untuk jaringan internal yang terpercaya.</p>
+ </div>
+ </div>
+
+ <div class="glass p-5 rounded-2xl mt-5 max-w-4xl border-emerald-500/20" data-anim="6" style="background:rgba(16,185,129,.05)">
+ <div class="flex items-center gap-2 mb-2">
+ <iconify-icon icon="lucide:shield-check" width="16" class="text-emerald-500"></iconify-icon>
+ <h4 class="text-sm font-semibold text-emerald-700">Hasil Positif</h4>
+ </div>
+ <p class="text-xs text-emerald-600/80 font-light leading-relaxed">Sistem autentikasi login terbukti aman dari serangan peretasan password otomatis (Brute-Force) dan injeksi kode berbahaya (SQL Injection).</p>
+ </div>
+ </div>
+ </div>
+
+ <!-- SLIDE 6: KONTAK -->
+ <div class="slide slide-bg-dark" id="slide-5">
+ <div class="grid-overlay"></div>
+ <div class="orb" style="width:600px;height:600px;background:#2563eb;top:50%;left:50%;transform:translate(-50%,-50%);opacity:.06"></div>
+ <div class="slide-inner footer-slide text-center">
+ <div class="label" data-anim="1"><span class="label-dot"></span></div>
+ <h2 data-anim="2" class="text-3xl sm:text-5xl font-bold tracking-tight mt-3 mb-4 text-slate-900">Contact</h2>
+ <p data-anim="3" class="text-slate-400 font-light mb-10 max-w-md mx-auto"></p>
+ <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto mb-8" data-anim="4">
+ <a href="https://wa.me/62895424479030" target="_blank" rel="noopener" class="contact-card" style="position: relative; z-index: 10;"><div class="contact-icon"><iconify-icon icon="lucide:phone" width="24"></iconify-icon></div><h3 class="text-sm font-semibold text-slate-900 mb-1">WhatsApp</h3><p class="text-xs text-slate-400 font-light">0895-4244-79030</p></a>
+ <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mnadhifh@gmail.com" target="_blank" rel="noopener" class="contact-card" style="position: relative; z-index: 50; pointer-events: auto !important; cursor: pointer !important;">
+    <div class="contact-icon"><iconify-icon icon="lucide:mail" width="24"></iconify-icon></div>
+    <h3 class="text-sm font-semibold text-slate-900 mb-1">Email</h3>
+    <p class="text-xs text-slate-400 font-light break-all">mnadhifh@gmail.com</p>
+</a>
+ <a href="https://www.linkedin.com/in/muhammad-nadhif-hermanto-264384233" target="_blank" rel="noopener" class="contact-card" style="position: relative; z-index: 10;"><div class="contact-icon"><iconify-icon icon="lucide:linkedin" width="24"></iconify-icon></div><h3 class="text-sm font-semibold text-slate-900 mb-1">LinkedIn</h3><p class="text-xs text-slate-400 font-light">Profil LinkedIn</p></a>
+ </div>
+ <div data-anim="5"><button onclick="copyToClipboard('mnadhifh@gmail.com')" class="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-blue-600 transition-colors cursor-pointer group"><iconify-icon icon="lucide:copy" width="14" class="group-hover:scale-110 transition-transform"></iconify-icon>Salin alamat email</button></div>
+ <div class="divider mt-10 mb-6"></div>
+ <div data-anim="6" class="flex flex-col sm:flex-row items-center justify-center gap-4 text-slate-400 text-xs">
+ <div class="flex items-center gap-2"><img src="https://z-cdn-media.chatglm.cn/files/8ed5d64f-0929-4aaf-a4ee-d7623ac7f81c.png?auth_key=1880858208-36408be5d32f472f89dd11e6d37ef1ea-0-d6cb3d422c1e4d6eee43f11e4fd7bac9" alt="Nadhif" class="w-5 h-5 rounded-md object-cover object-top" onerror="this.style.display='none'"><span class="font-semibold text-slate-600">Muhammad Nadhif Hermanto<span class="text-blue-600">.</span></span></div>
+ <span>&copy; 2026</span><span>IT CCTV & OSINT</span>
+ </div>
+ </div>
+ </div>
+
+</div>
+
+<script>
+const slides=document.querySelectorAll('.slide');const dots=document.querySelectorAll('.side-dot');const mobileBtns=document.querySelectorAll('.mobile-nav-btn');const prevBtn=document.getElementById('prevBtn');const nextBtn=document.getElementById('nextBtn');const progressBar=document.getElementById('progressBar');const counterCurrent=document.getElementById('counterCurrent');const scrollIndicator=document.getElementById('scrollIndicator');const TOTAL=slides.length;let current=0,isAnimating=false,touchStartX=0,touchStartY=0,isTouchScrolling=false;
+
+function goSlide(index){if(isAnimating||index===current)return;if(index<0)index=TOTAL-1;if(index>=TOTAL)index=0;isAnimating=true;slides[current].classList.remove('active');dots[current].classList.remove('active');mobileBtns.forEach(b=>{if(parseInt(b.dataset.slide)===current)b.classList.remove('active')});current=index;slides[current].classList.add('active');dots[current].classList.add('active');mobileBtns.forEach(b=>{if(parseInt(b.dataset.slide)===current)b.classList.add('active');else b.classList.remove('active')});counterCurrent.textContent=String(current+1).padStart(2,'0');progressBar.style.width=((current+1)/TOTAL*100)+'%';slides[current].scrollTop=0;updateScrollIndicator();setTimeout(()=>{isAnimating=false},850)}
+window.goSlide=goSlide;
+
+function updateScrollIndicator(){const s=slides[current];const hasScroll=s.scrollHeight>s.clientHeight+50;if(scrollIndicator)scrollIndicator.style.display=(hasScroll&&window.innerWidth<=768)?'flex':'none'}
+
+prevBtn.addEventListener('click',()=>goSlide(current-1));nextBtn.addEventListener('click',()=>goSlide(current+1));dots.forEach(d=>{d.addEventListener('click',()=>goSlide(parseInt(d.dataset.slide)))});mobileBtns.forEach(b=>{b.addEventListener('click',()=>goSlide(parseInt(b.dataset.slide)))});
+
+document.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();goSlide(current-1)}if(e.key==='ArrowRight'||e.key==='ArrowDown'||e.key===' '){e.preventDefault();goSlide(current+1)}if(e.key==='Home'){e.preventDefault();goSlide(0)}if(e.key==='End'){e.preventDefault();goSlide(TOTAL-1)}});
+
+document.addEventListener('touchstart',e=>{touchStartX=e.changedTouches[0].screenX;touchStartY=e.changedTouches[0].screenY;isTouchScrolling=false},{passive:true});
+document.addEventListener('touchmove',e=>{const dx=Math.abs(e.changedTouches[0].screenX-touchStartX);const dy=Math.abs(e.changedTouches[0].screenY-touchStartY);if(dy>dx)isTouchScrolling=true},{passive:true});
+document.addEventListener('touchend',e=>{if(isTouchScrolling)return;const diff=touchStartX-e.changedTouches[0].screenX;if(Math.abs(diff)>80){diff>0?goSlide(current+1):goSlide(current-1)}},{passive:true});
+
+let wheelTimeout=false;document.addEventListener('wheel',e=>{const s=slides[current];const atTop=s.scrollTop<=5;const atBottom=s.scrollTop+s.clientHeight>=s.scrollHeight-5;if(e.deltaY>0&&atBottom){if(wheelTimeout)return;wheelTimeout=true;goSlide(current+1);setTimeout(()=>{wheelTimeout=false},1200)}else if(e.deltaY<0&&atTop){if(wheelTimeout)return;wheelTimeout=true;goSlide(current-1);setTimeout(()=>{wheelTimeout=false},1200)}},{passive:false});
+
+window.copyToClipboard = function(text) {
+    if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => {
+            showToast('Email berhasil disalin!');
+        }).catch(() => {
+            fallbackCopyText(text);
+        });
+    } else {
+        fallbackCopyText(text);
+    }
+};
+
+function fallbackCopyText(text) {
+    var textArea = document.createElement("textarea");
+    textArea.value = text;
+    textArea.style.position = "fixed";
+    textArea.style.left = "-999999px";
+    textArea.style.top = "-999999px";
+    document.body.appendChild(textArea);
+    textArea.focus();
+    textArea.select();
+    try {
+        document.execCommand('copy');
+        showToast('Email berhasil disalin!');
+    } catch (err) {
+        showToast('Gagal menyalin email.');
+    }
+    document.body.removeChild(textArea);
+}
+
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2500)}
+
+document.querySelectorAll('img').forEach(img=>{if(img.complete)img.classList.add('loaded');else img.addEventListener('load',()=>img.classList.add('loaded'))});
+</script>
+</body>
+</html>
